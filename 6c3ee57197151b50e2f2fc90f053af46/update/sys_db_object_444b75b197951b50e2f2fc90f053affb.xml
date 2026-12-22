@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_db_object">
+    <sys_db_object action="INSERT_OR_UPDATE">
+        <access/>
+        <actions_access>true</actions_access>
+        <alter_access>true</alter_access>
+        <caller_access/>
+        <client_scripts_access>true</client_scripts_access>
+        <configuration_access>false</configuration_access>
+        <create_access>true</create_access>
+        <create_access_controls>false</create_access_controls>
+        <delete_access>false</delete_access>
+        <filter_extension/>
+        <is_data_interface>false</is_data_interface>
+        <is_df_table>false</is_df_table>
+        <is_extendable>true</is_extendable>
+        <label>Onboarding Request</label>
+        <live_feed_enabled>false</live_feed_enabled>
+        <name>x_2066617_employ_0_onboarding_request</name>
+        <number_ref display_value="ONB">944bb5b197951b50e2f2fc90f053af63</number_ref>
+        <provider_class/>
+        <read_access>true</read_access>
+        <scriptable_table>false</scriptable_table>
+        <super_class/>
+        <sys_class_name>sys_db_object</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-22 08:09:47</sys_created_on>
+        <sys_id>444b75b197951b50e2f2fc90f053affb</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Onboarding Request</sys_name>
+        <sys_package display_value="Employee Onboarding Automation" source="x_2066617_employ_0">6c3ee57197151b50e2f2fc90f053af46</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Onboarding Automation">6c3ee57197151b50e2f2fc90f053af46</sys_scope>
+        <sys_update_name>sys_db_object_444b75b197951b50e2f2fc90f053affb</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-22 08:09:49</sys_updated_on>
+        <update_access>true</update_access>
+        <user_role/>
+        <ws_access>true</ws_access>
+    </sys_db_object>
+</record_update>

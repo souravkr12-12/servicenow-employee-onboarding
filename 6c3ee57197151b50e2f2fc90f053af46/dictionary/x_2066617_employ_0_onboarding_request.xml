@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="444b75b197951b50e2f2fc90f053affb" label="Onboarding Request" max_length="40" name="x_2066617_employ_0_onboarding_request" type="collection">
+        <element label="Manager" max_length="32" name="manager" reference="sys_user" type="reference"/>
+        <element choice="3" label="Laptop Tier" max_length="40" name="laptop_tier" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="High-Value(MacBook Pro)" sequence="1" value="high_value_macbook_pro"/>
+                <element inactive_on_update="false" label="Standard Laptop" sequence="0" value="standard_laptop"/>
+            </choice>
+        </element>
+        <element choice="3" label="Department" max_length="40" name="department" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Sales" sequence="1" value="sales"/>
+                <element inactive_on_update="false" label="Finance" sequence="3" value="finance"/>
+                <element inactive_on_update="false" label="HR" sequence="2" value="hr"/>
+                <element inactive_on_update="false" label="Engineering" sequence="0" value="engineering"/>
+            </choice>
+        </element>
+        <element default="javascript:current.getTableName();" label="Class" max_length="80" name="sys_class_name" type="sys_class_name"/>
+        <element label="Allocated Asset" max_length="32" name="allocated_asset" reference="alm_hardware" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" display="true" label="Number" max_length="40" name="number" type="string"/>
+        <element label="New Hire" max_length="32" name="new_hire" reference="sys_user" type="reference"/>
+        <element label="Start Date" max_length="40" name="start_date" type="glide_date"/>
+        <index name="index">
+            <element name="allocated_asset"/>
+        </index>
+        <index name="index2">
+            <element name="manager"/>
+        </index>
+        <index name="index3">
+            <element name="new_hire"/>
+        </index>
+        <index name="index4">
+            <element name="sys_class_name"/>
+        </index>
+    </element>
+</database>
