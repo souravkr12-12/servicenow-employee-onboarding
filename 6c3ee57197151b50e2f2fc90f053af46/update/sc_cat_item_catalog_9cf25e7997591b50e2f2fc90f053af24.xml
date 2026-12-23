@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_catalog">
+    <sc_cat_item_catalog action="INSERT_OR_UPDATE">
+        <sc_cat_item display_value="Employee Onboarding &amp; IT Asset Request">f142163997591b50e2f2fc90f053af3c</sc_cat_item>
+        <sc_catalog display_value="Service Catalog">e0d08b13c3330100c8b837659bba8fb4</sc_catalog>
+        <sys_class_name>sc_cat_item_catalog</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-22 09:53:18</sys_created_on>
+        <sys_id>9cf25e7997591b50e2f2fc90f053af24</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Service Catalog.Employee Onboarding &amp; IT Asset Request</sys_name>
+        <sys_package display_value="Employee Onboarding Automation" source="x_2066617_employ_0">6c3ee57197151b50e2f2fc90f053af46</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Onboarding Automation">6c3ee57197151b50e2f2fc90f053af46</sys_scope>
+        <sys_update_name>sc_cat_item_catalog_9cf25e7997591b50e2f2fc90f053af24</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-22 09:53:18</sys_updated_on>
+    </sc_cat_item_catalog>
+</record_update>

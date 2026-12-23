@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
-    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="444b75b197951b50e2f2fc90f053affb" label="Onboarding Request" max_length="40" name="x_2066617_employ_0_onboarding_request" type="collection">
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="444b75b197951b50e2f2fc90f053affb" label="Onboarding Request" max_length="40" name="x_2066617_employ_0_onboarding_request" type="collection">
         <element label="Manager" max_length="32" name="manager" reference="sys_user" type="reference"/>
         <element choice="3" label="Laptop Tier" max_length="40" name="laptop_tier" type="choice">
             <choice>
